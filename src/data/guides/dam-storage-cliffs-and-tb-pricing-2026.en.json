@@ -1,0 +1,70 @@
+{
+  "slug": "dam-storage-cliffs-and-tb-pricing-2026",
+  "title": "DAM Storage Cliffs & TB Pricing Guide (2026)",
+  "summary": "A concrete 2026 cost comparison of all 11 commercial digital asset management libraries in our catalog—Air, Dash, Filecamp, Stockpress, Iconik, Playbook, Dropmark, Pixieset, SmugMug, Pic-Time, and Eagle—across 100 GB, 500 GB, 1 TB, 2 TB, and 5 TB, covering unlimited-user flat tiers, storage add-ons, per-seat bundles, and one-time desktop licenses.",
+  "published": "2026-12-20",
+  "readMin": 8,
+  "sections": [
+    {
+      "heading": "Why DAM Budgets Jump Unexpectedly Between 100 GB and 5 TB",
+      "body": "Two digital asset platforms with similar entry-level sticker prices can sit thousands of dollars apart once your media library crosses 500 GB or 2 TB. The gap comes from four distinct pricing models used across the 11 commercial DAM libraries in this directory: unlimited-user capacity tiers, flat bases with paid TB add-ons, per-seat storage bundles, and one-time desktop licenses.",
+      "bullets": [
+        "Unlimited-user capacity tiers (Filecamp, Stockpress, Dash): Your bill stays flat as headcount grows, yet crossing a storage threshold forces an entire plan jump.",
+        "Flat base plus storage add-on (Air): You pay a high floor upfront with unlimited seats and a large base pool, then buy extra terabytes incrementally instead of jumping tiers.",
+        "Per-seat storage bundles (Playbook, Dropmark, Iconik): Adding editors or reviewers multiplies the entire monthly invoice—even when total library size stays unchanged.",
+        "Photography gallery plans and desktop licenses (Pixieset, SmugMug, Pic-Time, Eagle): Priced primarily for solo creators or local teams, keeping costs under $50/mo up to 5 TB if team collaboration requirements are light."
+      ]
+    },
+    {
+      "heading": "Unlimited-User Flat Tiers and Storage Add-Ons: Air, Dash, Filecamp, and Stockpress",
+      "body": "Teams with many occasional downloaders—sales reps, regional marketers, retail partners, or agencies—often save the most with unlimited-user platforms. However, published tier ceilings differ dramatically, and hitting a ceiling requires confirming custom overage pricing with the vendor before signing.",
+      "bullets": [
+        "Filecamp (Basic 20 GB $29/mo, Advanced 50 GB $59/mo, Pro 100 GB $89/mo, unlimited users, 30-day free trial): Lowest flat entry at 100 GB ($89/mo, $1,068/yr). Because 100 GB is the highest published tier cap, 500 GB, 1 TB, 2 TB, and 5 TB budgets require a direct quote on extra storage.",
+        "Stockpress (Essentials 200 GB $99/mo, Pro 500 GB $175/mo, Premium 1 TB $225/mo, unlimited users, 3 GB free tier): Jumps +$76/mo from 100 GB ($99/mo, $1,188/yr) to 500 GB ($175/mo, $2,100/yr), then +$50/mo to reach 1 TB ($225/mo, $2,700/yr). A 10% annual discount is listed on the rate card; 2 TB and 5 TB exceed the 1 TB published cap and require invoice confirmation.",
+        "Dash (Start Up 10 GB $109/mo, 50 GB $239/mo, 100 GB $389/mo, Established 500 GB $589/mo, unlimited users, 14-day free trial): Steepest tier jumps in this group—+$130/mo at 50 GB, +$150/mo at 100 GB ($4,668/yr), and +$200/mo at 500 GB ($589/mo, $7,068/yr). Capacity beyond 500 GB (1 TB, 2 TB, 5 TB) needs a custom expansion quote.",
+        "Air (Business $900/mo annual with 2 TB included, unlimited seats, +$500/yr per extra TB, 10 GB free): Flat at $900/mo ($10,800/yr) across 100 GB, 500 GB, 1 TB, and 2 TB. At 5 TB (+3 TB above base at $0.04167/GB/mo), annual billing lands at $1,025.01/mo ($12,300.12/yr). Monthly billing removes the 17% annual discount, pushing 2 TB to roughly $1,084.34/mo and 5 TB to $1,234.95/mo."
+      ]
+    },
+    {
+      "heading": "Per-Seat Storage Bundles: Playbook, Dropmark, and Iconik",
+      "body": "Per-seat plans look inexpensive for a 1-person or 3-person creative pod, yet costs scale linearly with every paid member. Watch closely for the distinction between solo-user and 5-, 10-, or 25-seat budgets—and verify whether storage allowances pool across seats or apply strictly per individual account.",
+      "bullets": [
+        "Playbook (Pro $10/member/mo with 2 TB base, Team $20/member/mo with 3 TB base, 100 GB / 300-asset free tier, 20% annual discount): At 5 seats on annual billing, 100 GB–2 TB totals $50/mo ($600/yr; $62.50/mo monthly) and steps up to $100/mo ($1,200/yr; $125/mo monthly) when crossing into the Team tier at 5 TB. At 10 seats, annual totals are $100/mo (100 GB–2 TB) and $200/mo (5 TB); at 25 seats, $250/mo and $500/mo. Solo buyers hit $10/mo up to 2 TB and $20/mo at the top published 3 TB Team tier, so confirm overage rules above 3 TB.",
+        "Dropmark (Solo $4/user/mo up to 500 GB, Team $5/user/mo up to 1 TB, Lite free forever, 20% annual discount): At 1 seat, annual cost is $4/mo ($48/yr) for 100–500 GB and $5/mo ($60/yr) at 1 TB+. At 5 seats, expect $20/mo ($240/yr; $25/mo monthly) up to 500 GB and $25/mo ($300/yr; $31.25/mo monthly) at 1 TB+. At 10 seats it reaches $40–$50/mo; at 25 seats, $100–$125/mo. Confirm pooled vs per-user limits before moving 2 TB or 5 TB into Dropmark.",
+        "Iconik (Standard User $65/user/mo with 500 GB tier cap listed; rate card notes $9 browse, $65 standard, $120 power, plus free collaborator seat): Assuming all paid Standard seats, 1 seat costs $65/mo ($780/yr), 5 seats cost $325/mo ($3,900/yr), 10 seats cost $650/mo ($7,800/yr)—surpassing Dash's $589/mo at 500 GB—and 25 seats hit $1,625/mo ($19,500/yr), exceeding Air Business even at 5 TB. Mixing $9 browse seats with fewer Standard or Power seats can dramatically lower that total, so request a role-based quote and confirm cloud storage pass-through rates beyond 500 GB."
+      ]
+    },
+    {
+      "heading": "Client Gallery Plans and One-Time Desktop Licenses: Pixieset, SmugMug, Pic-Time, and Eagle",
+      "body": "Photographers, independent studios, and design teams that do not need enterprise permission workflows can store multi-terabyte libraries for a fraction of B2B DAM pricing. The trade-off is fewer seats, narrower governance features, and—in the case of desktop apps—responsibility for your own disks and backups.",
+      "bullets": [
+        "Pixieset (Basic 10 GB $8/mo, 100 GB $16/mo, 1 TB $24/mo, Ultimate 5 TB $40/mo annual; 3 GB free; 20% annual discount): Smooth, predictable jumps—$16/mo ($192/yr) at 100 GB, $24/mo ($288/yr) for 500 GB–1 TB, and $40/mo ($480/yr) for 2 TB–5 TB. Monthly billing lifts those rates to $20, $30, and $50/mo respectively.",
+        "SmugMug (Direct 1 TB $20/mo, Portfolio 5 TB $23.50/mo, Pro 10 TB $37/mo, 14-day free trial, unlimited photos listed): Virtually flat from 100 GB to 5 TB—$20/mo ($240/yr) up to 1 TB and $23.50/mo ($282/yr) for 2 TB–5 TB—making it the lowest-cost published cloud gallery tier at 2 TB and 5 TB.",
+        "Pic-Time (Beginner 20 GB $7/mo, 100 GB $21/mo, Advanced 5 TB $42/mo annual; 10 GB free; 16% annual discount): One clean jump doubles the bill from $21/mo ($252/yr) at 100 GB to $42/mo ($504/yr) across 500 GB, 1 TB, 2 TB, and 5 TB. Monthly billing moves those figures to $25/mo and $50/mo.",
+        "Eagle ($34.95 one-time desktop license per seat, 30-day free trial, no cloud storage cap): Software cost is $34.95 for 1 seat ($2.91/mo amortized over Year 1), $174.75 upfront for 5 seats ($14.56/mo Year 1), $349.50 for 10 seats ($29.12–$29.13/mo Year 1), and $873.75 for 25 seats ($72.81/mo Year 1). From Year 2 onward, license cost drops to $0 before any optional upgrades, but teams must budget separately for local drives, NAS hardware, or external cloud sync to share 1–5 TB safely."
+      ]
+    },
+    {
+      "heading": "Side-by-Side Cost Matrix: 100 GB to 5 TB (5-Seat Team, Annual Billing)",
+      "body": "Comparing every commercial DAM library on one baseline—5 active team members billed annually—shows how quickly storage cliffs invert the ranking. Remember that figures flagged as capped reflect each vendor's highest published tier in our catalog rather than guaranteed unlimited storage.",
+      "bullets": [
+        "100 GB (5 seats, annual): Eagle $14.56/mo amortized ($174.75 upfront) · Pixieset $16/mo (1-seat gallery tier) · SmugMug $20/mo (1-seat gallery tier) · Dropmark $20/mo · Pic-Time $21/mo (1-seat gallery tier) · Playbook $50/mo · Filecamp $89/mo · Stockpress $99/mo · Iconik $325/mo (all Standard seats) · Dash $389/mo · Air $900/mo.",
+        "500 GB (5 seats, annual): Eagle $14.56/mo amortized · SmugMug $20/mo · Dropmark $20/mo · Pixieset $24/mo · Pic-Time $42/mo · Playbook $50/mo · Filecamp $89/mo (above 100 GB cap—quote overage) · Stockpress $175/mo · Iconik $325/mo · Dash $589/mo · Air $900/mo.",
+        "1 TB (5 seats, annual): Eagle $14.56/mo amortized · SmugMug $20/mo · Pixieset $24/mo · Dropmark $25/mo · Pic-Time $42/mo · Playbook $50/mo · Filecamp $89/mo (quote overage above 100 GB) · Stockpress $225/mo · Iconik $325/mo (quote storage above 500 GB/seat) · Dash $589/mo (quote overage above 500 GB) · Air $900/mo.",
+        "2 TB (5 seats, annual): Eagle $14.56/mo amortized · SmugMug $23.50/mo · Dropmark $25/mo (confirm cap above 1 TB/seat) · Pixieset $40/mo · Pic-Time $42/mo · Playbook $50/mo · Filecamp $89/mo (quote overage) · Stockpress $225/mo (quote overage above 1 TB) · Iconik $325/mo (quote storage) · Dash $589/mo (quote overage) · Air $900/mo (exact included ceiling).",
+        "5 TB (5 seats, annual): Eagle $14.56/mo amortized (plus own disk/NAS) · SmugMug $23.50/mo · Dropmark $25/mo (confirm overage) · Pixieset $40/mo · Pic-Time $42/mo · Playbook $100/mo (verify pooled limit) · Filecamp $89/mo (quote overage) · Stockpress $225/mo (quote overage) · Iconik $325/mo (quote storage) · Dash $589/mo (quote overage) · Air $1,025.01/mo (published +$500/yr/TB add-on included)."
+      ]
+    },
+    {
+      "heading": "Practical Procurement Checklist Before Signing a DAM Contract",
+      "body": "Published pricing pages are built for self-serve comparison, not final contract protection. Use the four checks below before approving an annual invoice, especially if your creative archive is growing by more than 500 GB per year.",
+      "bullets": [
+        "Confirm exact storage ceiling and overage units: For Filecamp (100 GB cap), Dash (500 GB cap), and Stockpress (1 TB cap), ask in writing what the next 500 GB or 1 TB costs before your library fills up.",
+        "Separate creator seats from viewer seats: On Iconik, Playbook, and Dropmark, map how many users genuinely upload or edit versus simply browse, and verify whether guest download links trigger paid seats.",
+        "Negotiate annual vs monthly lock-in: Published annual discounts run 10% (Stockpress), 16% (Pic-Time), 17% (Air), and 20% (Dropmark, Pixieset, Playbook)—worth taking only after a 14- or 30-day trial confirms folder structure and search speed.",
+        "Account for non-software costs on desktop tools: Pair Eagle's $34.95 one-time license with realistic backup, NAS, and cloud-sync expenses when comparing against Air, Dash, or Stockpress.",
+        "Budget-estimate notice: All figures in this guide reflect public list prices verified in our catalog as of 2026-12-20 and are intended strictly for budget planning; taxes, currency conversion, legacy plans, and custom enterprise storage quotes must be confirmed on the vendor's official invoice."
+      ]
+    }
+  ]
+}

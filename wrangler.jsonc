@@ -1,0 +1,104 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "asset-ruff-dir",
+  "compatibility_date": "2025-11-18",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "main": "src/worker/index.ts",
+  "assets": {
+    "binding": "ASSETS",
+    "directory": "./dist/client"
+  },
+  "observability": {
+    "enabled": true
+  },
+  "triggers": {
+    "crons": [
+      "0 10 * * *"
+    ]
+  },
+  "vars": {
+    "SITE_STAGE": "prod",
+    "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+    "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+  },
+  "routes": [
+    {
+      "pattern": "assetruff.windseed.app/*",
+      "zone_name": "windseed.app"
+    }
+  ],
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "asset-ruff-dir-db",
+      "database_id": "6536e8d7-9b97-4b3f-b425-0429bc4ba848",
+      "migrations_dir": "migrations"
+    }
+  ],
+  "services": [
+    {
+      "binding": "WINDSEED_AUTH",
+      "service": "windseed-app"
+    }
+  ],
+  "env": {
+    "dev": {
+      "name": "asset-ruff-dir-dev",
+      "vars": {
+        "SITE_STAGE": "dev",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://dev.windseed.app",
+        "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+      },
+      "routes": [
+        {
+          "pattern": "assetruff-dev.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "asset-ruff-dir-db-dev",
+          "database_id": "9b047819-31b2-4219-8297-076f73603637",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app-dev"
+        }
+      ]
+    },
+    "prod": {
+      "name": "asset-ruff-dir",
+      "vars": {
+        "SITE_STAGE": "prod",
+        "WINDSEED_ACCOUNT_ORIGIN": "https://windseed.app",
+        "INDEXNOW_KEY": "ef05aad9beeb88c4be19320b8402cf67"
+      },
+      "routes": [
+        {
+          "pattern": "assetruff.windseed.app/*",
+          "zone_name": "windseed.app"
+        }
+      ],
+      "d1_databases": [
+        {
+          "binding": "DB",
+          "database_name": "asset-ruff-dir-db",
+          "database_id": "6536e8d7-9b97-4b3f-b425-0429bc4ba848",
+          "migrations_dir": "migrations"
+        }
+      ],
+      "services": [
+        {
+          "binding": "WINDSEED_AUTH",
+          "service": "windseed-app"
+        }
+      ]
+    }
+  }
+}

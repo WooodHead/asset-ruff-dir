@@ -1,0 +1,71 @@
+{
+  "slug": "dam-procurement-rfp-and-media-api-guide-2026",
+  "title": "B2B DAM Procurement RFP & Media API Guide (2026)",
+  "summary": "Verified 2026-12-20 pricing breakdown of all 9 commercial media transformation APIs and 3 commercial large-file delivery tools in AssetRuff, paired with a weighted B2B RFP scoring checklist covering storage overage, guest reviewer fees, CDN egress, bulk export rights, SSO, and annual renewal caps.",
+  "published": "2026-12-20",
+  "readMin": 8,
+  "sections": [
+    {
+      "heading": "Why Media APIs and Delivery Tools Bill Differently Than DAM Seats",
+      "body": "Standard DAM libraries usually price around storage buckets or unlimited-seat flat tiers. By contrast, media transformation APIs and high-speed delivery platforms meter moving parts: credit pools, active processing/encoding GBs, CDN egress, cached transformations, or per-member cloud mounts. As of 2026-12-20, AssetRuff tracks verified public pricing for 9 commercial media-transform platforms and 3 commercial file-delivery tools (plus 9 unpriced media-transform tools and 13 unpriced file-delivery tools that require custom quotes or direct sales checks). All rates and checklist items below are for reference and planning only and do not constitute legal, tax, or professional certification advice."
+    },
+    {
+      "heading": "Commercial Media Transformation APIs: Verified Pricing (9 Tools)",
+      "body": "Every rate below comes directly from AssetRuff's verified 2026-12-20 catalog. Pay close attention to whether a listed limit measures stored GBs, monthly encoding/processing GBs, or blended transformation credits.",
+      "bullets": [
+        "Cloudinary (cloudinary): Plus $89/mo (225 GB / credit tier, 3 users) and Advanced $224/mo (600 GB / credit tier, 5 users). Free forever tier includes 3 users; usage past the top published tier moves to custom quotes or overage.",
+        "Filestack (filestack): Start $69/mo (50 GB, 1 seat), Grow $199/mo (150 GB, 3 seats), and Scale $379/mo (400 GB, 10 seats), billed monthly. Free tier covers 1 GB.",
+        "Uploadcare (uploadcare): Pro $66/mo (10 GB, 3 seats) and Business $166/mo (50 GB, 10 seats), plus $0.25/GB overage. Annual billing reflects a 16% discount over published monthly rates; free tier covers 1 GB.",
+        "Transloadit (transloadit): Lite $29/mo (15 GB, 2 seats) and Pro $54/mo (40 GB, 3 seats), plus $1.80–$2/GB overage (modeled at $1.80/GB in AssetRuff). Annual billing reflects a 22% discount over published monthly rates; free tier includes 5 GB/mo. Note that Transloadit bills active processing/encoding GBs rather than cold storage.",
+        "Imgix (imgix): Starter $25/mo (50 credits/GB, 3 seats), Basic $75/mo (187.5 credits/GB, 5 seats), and Midrange $150/mo (415 credits/GB, 10 seats). Annual billing includes a 17% discount (2 months free annually) versus published monthly pricing.",
+        "Sirv (sirv): Business $55/mo (20 GB, 20 seats) and higher tier $999/mo (300 GB, 50 seats), plus $3/extra seat/mo. Free trial/tier starts at 0.5 GB.",
+        "ShortPixel (shortpixel): Unlimited Yearly plans at $8.33/mo (1,000 tier, 1 seat) and $13.33/mo (5,000 tier, 1 seat) billed annually. Includes 100 free credits/mo for WordPress and bulk image/PDF compression.",
+        "Gumlet (gumlet): Creator $9/mo (2 TB, 2 seats), Growth $24/mo (4 TB, 5 seats), and Business $71/mo (10 TB, 10 seats), plus $0.05/GB overage. Includes 2 GB free.",
+        "Bytescale (bytescale): Basic $7/mo (10 GB, 1 seat), Plus $35/mo (50 GB, 3 seats), and Advanced $195/mo (300 GB, 10 seats), plus $0.05/GB overage. Also offers pay-as-you-go at $0.05/GB."
+      ]
+    },
+    {
+      "heading": "Commercial High-Speed File Delivery Tools: Verified Pricing (3 Tools)",
+      "body": "Teams shooting raw 4K/8K video or moving multi-hundred-gigabyte client deliverables often pair a DAM with a dedicated delivery link tool or cloud-mounted filesystem. These three vendors cover the three dominant billing structures.",
+      "bullets": [
+        "MASV (masv): Pure usage billing at $0.25/GB pay-as-you-go, with 15 GB free monthly. Zero seat fees, ideal for spiky agency deliveries where some months move almost nothing.",
+        "LucidLink (lucidlink): Starter $7/member/mo (100 GB per-seat baseline in catalog) and Business $27/member/mo (400 GB per-seat baseline in catalog), plus $7/100 GB ($0.07/GB) overage. Annual billing offers a 15% discount over published monthly pricing; 30-day free trial.",
+        "Dropbox (dropbox): Standard $15/user/mo (3 TB per-seat baseline in catalog) and Advanced $24/user/mo (15 TB per-seat baseline in catalog), with 2 GB basic free. Works well for general team file sync, though large video workflows may hit bandwidth throttling or desktop cache limits."
+      ]
+    },
+    {
+      "heading": "Cost Snapshot at 100 GB, 500 GB, and 1 TB (5 Seats, Annual)",
+      "body": "Comparing published sticker prices hides huge divergences once overage kicks in. The modeled monthly costs below apply AssetRuff's calculator logic for 5 seats on annual billing using each vendor's verified 2026-12-20 parameters. Vendors whose top published tier stops below 1 TB hold flat at that top tier in the calculator—in real contracts, ask Sales for custom volume quotes above those caps.",
+      "bullets": [
+        "Low-cost compression & high-storage tiers: ShortPixel stays at $8.33/mo (annual unlimited plugin tier) and Gumlet starts at $9.00/mo up to 2 TB (note seat limits: Gumlet Growth at $24/mo covers 5 seats and 4 TB; AssetRuff's estimate checks storage cap first). Dropbox Standard totals $75.00/mo for 5 seats.",
+        "Mid-tier API bundles at 500 GB / 5 seats: Imgix models at $150.00/mo annual ($180.72/mo if billed monthly), Cloudinary at $224.00/mo (600 GB cap), Bytescale at $205.00/mo ($195 base + 200 GB × $0.05; $230.00/mo at 1 TB), and Filestack at $379.00/mo (400 GB cap before custom overage).",
+        "Explicit high-overage APIs at 500 GB / 5 seats: Uploadcare climbs from $178.50/mo (100 GB) to $278.50/mo (500 GB; $331.55/mo monthly) and $403.50/mo (1 TB) at $0.25/GB over. Transloadit climbs from $162.00/mo (100 GB) to $882.00/mo (500 GB; $1,130.77/mo monthly) and $1,782.00/mo (1 TB) at $1.80/GB—confirm whether your workload is cold storage or active monthly encoding GBs before budgeting.",
+        "Sharp tier jump example: Sirv leaps from $55/mo (20 GB) to $999.00/mo once you cross 20 GB into its 300 GB tier. Always verify the exact tier ceiling immediately above your 12-month growth forecast.",
+        "File delivery at 100 GB / 500 GB / 1 TB (5 seats): MASV scales strictly with transferred volume ($25.00 / $125.00 / $250.00). LucidLink models at $35.00/mo (100 GB on Starter) and $135.00/mo (500 GB or 1 TB on Business, covering 5 × 400 GB = 2 TB before $0.07/GB add-ons; $158.82/mo if billed monthly)."
+      ]
+    },
+    {
+      "heading": "B2B RFP Scoring Checklist (100-Point Procurement Matrix)",
+      "body": "Use this 100-point scoring rubric when collecting written proposals from two or three shortlisted vendors. Require every vendor to answer in writing inside the order form or MSA appendix so verbal sales promises become enforceable terms.",
+      "bullets": [
+        "1. Storage & processing overage caps (20 pts): Unit rate per extra GB or credit pack, whether unused credits roll over, hard spending caps or 80% warning alerts, and whether deleted or trashed versions still count toward billed storage.",
+        "2. Guest reviewer & collaborator fees (15 pts): Confirm whether external clients, freelancers, legal reviewers, and read-only view links are truly free and unlimited—or silently auto-converted into paid full seats.",
+        "3. CDN egress & transformation billing (15 pts): Clarify whether outbound bandwidth, cache misses, mobile crops, video HLS segments, and duplicate URL parameters bill separately from stored originals.",
+        "4. Bulk export & contract exit rights (15 pts): Guarantee original-resolution bulk export (with folder paths, XMP/IPTC metadata, tags, and version history) via S3 sync, CLI, or ZIP within 30 days after termination at $0 penalty fee.",
+        "5. SSO, SCIM & security controls (15 pts): Confirm whether SAML/OIDC SSO, SCIM provisioning, audit logs, signed private URLs, and regional data residency are included in the base plan or locked behind an enterprise tier upsell.",
+        "6. Annual renewal price cap (10 pts): Negotiate a maximum 3%–5% annual uplift cap on both base subscriptions and overage unit rates, plus explicit written opt-out notice windows (30 days instead of 90).",
+        "7. SLA, support & disaster recovery (10 pts): Request published uptime targets, credit remedies, backup/restore RPO and RTO windows, scheduled maintenance notices, and sandbox access for testing API migrations."
+      ]
+    },
+    {
+      "heading": "Contract Red Flags & Negotiation Tactics",
+      "body": "Procurement teams frequently trim 15%–30% off three-year total spend simply by catching billing clauses before kickoff rather than at renewal.",
+      "bullets": [
+        "Ask for a 90-day pilot with real assets: Synthetic demos never expose slow RAW previews, broken ICC color profiles, or unexpected transformation credit burn rates.",
+        "Separate origin storage from delivery bursts: If you host campaign hero videos or press kits that spike once per quarter, verify whether burst overage triggers a permanent annual tier upgrade (ratchet clause) or a single-month fee.",
+        "Document the true migration effort: Count not only file terabytes, but alt text, custom tags, approval history, and embedded public CDN URLs that would break across your storefront or CMS during a vendor switch.",
+        "Disclaimer: Public vendor prices, modeled scenarios, and RFP scoring guidance are verified as of 2026-12-20 for general informational reference only. They do not constitute legal, tax, financial, or professional certification advice. Always verify current pricing tiers, SLAs, and contract terms directly with each vendor and review binding agreements with qualified counsel."
+      ]
+    }
+  ]
+}

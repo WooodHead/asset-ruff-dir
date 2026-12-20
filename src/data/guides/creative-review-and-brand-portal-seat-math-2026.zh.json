@@ -1,0 +1,71 @@
+{
+  "slug": "creative-review-and-brand-portal-seat-math-2026",
+  "title": "2026 创意审校与品牌门户席位费用对比",
+  "summary": "拆解目录内全部 7 款品牌门户（Zeroheight、Supernova、Lingo、Flipsnack、Marq、Pitch、Beautiful.ai）与 11 款创意审校工具（Markup.io、ReviewStudio、PageProof、Krock.io、Wipster、Hightail、ProofHub、Ruttl、BugHerd、Approval Studio、Droplr）在 5、10、25 席位下的真实月费与年支出，标出固定月费反超按人计费的准确人数。",
+  "published": "2026-12-20",
+  "readMin": 7,
+  "sections": [
+    {
+      "heading": "为什么 5 人、10 人和 25 人团队的账单差距越来越大",
+      "body": "审校工具和品牌门户在刚上线时通常不贵。两三名设计师选一个每人 10 到 49 美元的套餐就能开工，可一年后产品经理、法务、客户经理和外部甲方都要进来点确认，月费很容易涨到 500 至 1,200 美元。",
+      "bullets": [
+        "纯按席位线性计费：每多加一名付费成员就要多付一份单价（如 Zeroheight、Marq、Pitch、Beautiful.ai、ReviewStudio、Wipster、Ruttl、Hightail、Krock.io、Droplr）。",
+        "固定基础费加编辑席位（Lingo）：先收工作区月租（100 GB 档 80 美元、200 GB 以上档 160 美元），再按每位编辑加收 16 美元/月，从第 1 人起就随人数上升。",
+        "固定席位包分档（Supernova、Flipsnack、BugHerd、Approval Studio）：人数控制在档位上限内（如 10、15、25 或 50 席位）价格不动，超额后要么跳档、要么另谈报价。",
+        "不限人数固定月费（ProofHub、Markup.io、PageProof）：起步价看似更高，但只要活跃成员超过 4 到 14 人，很快比按席位计费省钱。"
+      ]
+    },
+    {
+      "heading": "品牌门户 5 / 10 / 25 席位费用：全部 7 款商业产品",
+      "body": "品牌门户和设计规范网站分成两派：按编辑高价收费的设计系统文档工具，以及单价较低的演示稿与模板中心。注意存储容量从 100 GB 涨到 500 GB–1 TB 时，Beautiful.ai、Pitch、Marq 和 Lingo 都会触发升档。",
+      "bullets": [
+        "Zeroheight（Starter 年付每位编辑 49 美元/月，年付省 15%；价目表标注月付 59 美元，免费版含 1 份规范，容量上限 500 GB）：5 席位 245 美元/月（年支出 2,940 美元），10 席位 490 美元/月（5,880 美元/年），25 席位高达 1,225 美元/月（14,700 美元/年）。按目录 15% 折扣换算月付约为 288.24 / 576.47 / 1,441.18 美元。",
+        "Supernova（Pro 固定 199 美元/月，含 10 席位与 500 GB，有免费版）：5 人和 10 人都是 199 美元/月（年支出 2,388 美元），从第 5 人起就比 Zeroheight 便宜（245 美元对 199 美元）。目录未列出超 10 席位加购单价，25 人团队需向厂商单独询价。",
+        "Lingo（Starter 100 GB 基础费 80 美元/月 + 每位编辑 16 美元；Business 200 GB 上限基础费 160 美元/月 + 每位编辑 16 美元，30 天试用）：100 GB 下 5 / 10 / 25 席位分别为 160 / 240 / 480 美元/月；升至 500 GB 档位时按 Business 计为 240 / 320 / 560 美元/月（超 200 GB 需确认扩容价）。",
+        "Flipsnack（Business 年付折合 360 美元/月起，含 10 席位与 500 GB，支持免费预览）：5 人和 10 人固定 360 美元/月（年支出 4,320 美元），到第 8 名编辑时反超 Zeroheight（392 美元对 360 美元）。超 10 席位请直接核实报价。",
+        "Marq（Pro 100 GB 每人 10 美元/月、Business 500 GB 每人 16.67 美元/月，单人免费版，年付省 33%）：100 GB 年付为 50 / 100 / 250 美元/月；500 GB 年付为 83.35 / 166.70 / 416.75 美元/月。改月付后 100 GB 档约升至 74.63 / 149.25 / 373.13 美元/月。",
+        "Pitch（Plus 100 GB 每人 13 美元/月、Team 500 GB 每人 19 美元/月、Business 2 TB 每人 25 美元/月，5 席位内免费）：100 GB 为 65 / 130 / 325 美元/月；500 GB 为 95 / 190 / 475 美元/月；1 TB 为 125 / 250 / 625 美元/月。",
+        "Beautiful.ai（Pro 100 GB 每人 14.50 美元/月、Teams 1 TB 每人 40 美元/月，14 天试用）：100 GB 为 72.50 / 145 / 362.50 美元/月；升到 Teams（500 GB–1 TB）后直接跃升至 200 / 400 / 1,000 美元/月。"
+      ]
+    },
+    {
+      "heading": "创意审校工具 5 / 10 / 25 席位费用：全部 11 款商业产品",
+      "body": "创意审校工具的容量上限和席位包组合常制造反直觉的价格倒挂。还要留意低档容量是否够用——只审图片和 PDF 的团队，未必需要按视频大容量的高档位付钱。",
+      "bullets": [
+        "不限人数固定月费——ProofHub（Essential 100 GB 45 美元/月、Ultimate 500 GB 89 美元/月，年付省 10%，14 天试用）：100 GB 年付固定 45 美元/月（月付约 50 美元），500 GB 为 89 美元/月。Markup.io（Pro 100 GB 79 美元/月、Business 1 TB 499 美元/月，有免费版）：100 GB 为 79 美元/月（948 美元/年），超过 100 GB 骤升 420 美元至 499 美元/月（5,988 美元/年）。PageProof（Team 5 TB 上限 249 美元/月、Team Plus 10 TB 上限 499 美元/月，价目表标注不限容量与稿件）：5、10、25 席位均维持 249 美元/月（2,988 美元/年）。",
+        "固定席位包——Approval Studio（Lite 5 GB/5 席位 60 美元/月、Pro 30 GB/15 席位 160 美元/月、Pro XL 500 GB/50 席位 300 美元/月，年付省 10%，14 天试用）：100 GB 以上均需 Pro XL 300 美元/月（月付约 333.33 美元）；素材小于 30 GB 的团队选 Pro 只需 160 美元/月。BugHerd（Standard 50 GB/5 席位 42 美元、Studio 200 GB/10 席位 67 美元、Premium 1 TB/25 席位 125 美元，超额每人 6.60 美元/月）：100 GB 下 5 人和 10 人都是 67 美元/月，但若硬在 Studio 上加到 25 人要花 166 美元/月，反而比直接升到 Premium（125 美元/月，含 25 席位与 1 TB）贵出 41 美元！",
+        "大容量按席位工具（100 GB 起）——Droplr（Pro Plus 500 GB 每人 6 美元、Team 1 TB 每人 7 美元，3 天试用）：100–500 GB 为 30 / 60 / 150 美元/月，1 TB 为 35 / 70 / 175 美元/月。Krock.io（Pro 2 TB 每人 10 美元，免费版 2 GB/1 人）：50 / 100 / 250 美元/月。Hightail（Pro 500 GB 每人 12 美元、Teams 2 TB 每人 24 美元、Business 5 TB 每人 36 美元，免费版 2 GB）：500 GB 内 60 / 120 / 300 美元/月，到 1 TB 翻倍为 120 / 240 / 600 美元/月。Ruttl（Pro 500 GB 每人 18 美元，有免费版）：90 / 180 / 450 美元/月。",
+        "视频与多档按席位工具——Wipster（Personal 50 GB 每人 9.95 美元、Team 250 GB 每人 19.95 美元，14 天试用）：100 GB 以上按 Team 计为 99.75 / 199.50 / 498.75 美元/月；控制在 50 GB 内则仅 49.75 / 99.50 / 248.75 美元/月。ReviewStudio（Pro 25 GB 每人 12 美元、Advanced 50 GB 每人 20 美元，免费 3 个进行中审稿）：Advanced 档为 100 / 200 / 500 美元/月；控制在 25 GB 内按 Pro 计为 60 / 120 / 300 美元/月。"
+      ]
+    },
+    {
+      "heading": "准确反超人数表：什么时候该切到固定月费方案",
+      "body": "不用凭感觉估价。按 100 GB 年付基准计算，下面列出了按席位计费正好超过固定月费方案的临界人数（存储视频较多时，需额外核对更高容量档位）。",
+      "bullets": [
+        "4–5 席位即可切换：ProofHub Essential（45 美元/月不限人）在 5 人时低于 Krock.io（50 美元）。Markup.io Pro（79 美元/月不限人）在 4 人时低于 ReviewStudio Advanced（80 美元）和 Wipster Team（79.80 美元），在 5 人时低于 Ruttl（90 美元）。品牌门户方面，Supernova Pro（199 美元/月含 10 人）在 5 人时反超 Zeroheight（245 美元）；在 500 GB 档位也于 5 人时反超 Beautiful.ai Teams（200 美元）。",
+        "7–10 席位全面分化：Markup.io Pro（79 美元/月）在 7 人时低于 Hightail Pro（84 美元），8 人时低于 Krock.io（80 美元）。ProofHub Essential（45 美元/月）在 8 人时低于 Droplr（48 美元）。Supernova Pro（199 美元/月）在 8 人时反超 Lingo Starter（208 美元），在 1 TB 档位也于 8 人时反超 Pitch Business（200 美元）。Flipsnack Business（360 美元/月含 10 人）在 8 人时低于 Zeroheight（392 美元）。",
+        "13–16 席位转投专业审校固定档：PageProof Team（249 美元/月不限人，5 TB 上限）在 13 人时低于 ReviewStudio Advanced（260 美元）与 Wipster Team（259.35 美元），14 人时低于 Ruttl（252 美元）。Approval Studio Pro XL（300 美元/月，含 50 席位与 500 GB）在 16 人时低于 ReviewStudio Advanced（320 美元）。演示工具 100 GB 档位里，Beautiful.ai Pro 在 14 人时达到 203 美元，Pitch Plus 在 16 人时达到 208 美元。",
+        "20–25 席位大团队临界点：PageProof Team（249 美元/月）在 21 人时低于 Hightail Pro（500 GB 档 252 美元；若达 1 TB，Hightail 需 24 美元/人，11 人即被反超），25 人时低于 Krock.io（250 美元）。Marq Pro 100 GB 档在 20 人时达 200 美元，注意比较 Supernova 时需先核实对方是否允许超出 10 人席位上限。"
+      ]
+    },
+    {
+      "heading": "容易被忽略的 3 个账单陷阱",
+      "body": "只拿人数乘单价做预算，往往会在半年后多花一笔冤枉钱。正式采购前务必核查这三项规则。",
+      "bullets": [
+        "外部甲方评论者算不算付费席位：确认仅进来标注释、点通过的客户是免费访客，还是算作计费编辑。选择 ProofHub、Markup.io 或 PageProof 可以彻底省掉这项顾虑。",
+        "容量跳档与倒挂陷阱：Markup.io 在 100 GB 内只要 79 美元/月，但一超 100 GB 就暴涨到 499 美元/月，几乎是 PageProof Team（249 美元）的两倍。BugHerd 则相反——在 25 人团队里，留在 Studio 加席位（166 美元）比直接买 Premium（125 美元）反而多花 41 美元。",
+        "月付与年付价差：Marq（年付省 33%）、Zeroheight（15%）、ProofHub（10%）和 Approval Studio（10%）在按月付费时明显更贵；如果项目组人员经常临时增减，应先按月付价格做预算压力测试。"
+      ]
+    },
+    {
+      "heading": "按团队规模直接选型的简明建议",
+      "body": "不用逐一比完 18 款工具的功能表，先按活跃人数、外部审稿频率和文件体积归到对应梯队即可快速缩小范围。",
+      "bullets": [
+        "5 人以内小团队（文件少于 100 GB）：Marq（50 美元/月）、Pitch（65 美元/月）、Droplr（30 美元/月）、Krock.io（50 美元/月）或 ProofHub Essential（45 美元/月），首年预算均可控制在 800 美元以内。",
+        "5–12 人成长型团队（常有外部客户看稿）：优先看固定价格方案——ProofHub（45–89 美元/月）、严格控制在 100 GB 内的 Markup.io Pro（79 美元/月）、BugHerd Studio（67 美元/月含 10 人），以及设计规范门户 Supernova Pro（199 美元/月含 10 人）。",
+        "15–25 人以上工作室或代理商（大体积视频/PDF）：不限席位或大席位包最稳妥——BugHerd Premium（125 美元/月，含 25 人与 1 TB）、PageProof Team（249 美元/月不限人）以及 Approval Studio Pro XL（300 美元/月，含 50 人与 500 GB）。",
+        "预算估算说明：本文数据取自目录截至 2026-12-20 核实的官网公开价格，仅作采购前期测算参考；访客席位权限、超额存储单价、税费及超 10 席位定制报价（如 Supernova 与 Flipsnack），请一律以厂商官方正式账单为准。"
+      ]
+    }
+  ]
+}

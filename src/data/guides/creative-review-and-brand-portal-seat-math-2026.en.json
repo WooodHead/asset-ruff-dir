@@ -1,0 +1,71 @@
+{
+  "slug": "creative-review-and-brand-portal-seat-math-2026",
+  "title": "Creative Review & Brand Portal Seat Pricing (2026)",
+  "summary": "A seat-by-seat cost breakdown of all 7 commercial brand portal tools (Zeroheight, Supernova, Lingo, Flipsnack, Marq, Pitch, Beautiful.ai) and 11 creative review platforms (Markup.io, ReviewStudio, PageProof, Krock.io, Wipster, Hightail, ProofHub, Ruttl, BugHerd, Approval Studio, Droplr) across 5, 10, and 25 seats.",
+  "published": "2026-12-20",
+  "readMin": 7,
+  "sections": [
+    {
+      "heading": "Why Seat Math Splits Buyers Sharply at 5, 10, and 25 Users",
+      "body": "Creative review tools and brand portals rarely start expensive. Most teams begin with two or three designers and choose a $10–$49 per-editor plan. Twelve months later, product managers, legal reviewers, account leads, and external clients need access, turning a modest pilot into a $500–$1,200/mo renewal.",
+      "bullets": [
+        "Per-seat pricing scales linearly: Every new paid editor adds the full unit rate each month (for example, Zeroheight, Marq, Pitch, Beautiful.ai, ReviewStudio, Wipster, Ruttl, Hightail, Krock.io, and Droplr).",
+        "Hybrid base plus per-editor fees (Lingo): You pay a fixed workspace base ($80/mo at 100 GB or $160/mo at 200 GB+) plus $16/mo for every editor, so seat counts matter from seat #1.",
+        "Fixed seat-bucket tiers (Supernova, Flipsnack, BugHerd, Approval Studio): Costs stay flat inside a seat band (such as 10, 15, 25, or 50 seats), then step up—or require a custom quote—above the band.",
+        "Unlimited-user flat tiers (ProofHub, Markup.io, PageProof): Higher starting fees quickly beat per-seat plans once headcount reaches 4 to 14 active users."
+      ]
+    },
+    {
+      "heading": "Brand Portals at 5, 10, and 25 Seats: All 7 Commercial Tools",
+      "body": "Brand portals and design-system hubs split into two cost patterns: steep per-editor design-system docs versus lower per-seat presentation and template tools. Storage tier jumps also change the break-even math dramatically—notice Beautiful.ai, Pitch, Marq, and Lingo moving up tiers between 100 GB and 500 GB–1 TB.",
+      "bullets": [
+        "Zeroheight (Starter $49/editor/mo annual, 15% discount; rate card lists $59 monthly, free 1-styleguide tier, 500 GB cap): $245/mo at 5 seats ($2,940/yr), $490/mo at 10 seats ($5,880/yr), and $1,225/mo at 25 seats ($14,700/yr). Monthly billing at the catalog's 15% discount computes to ~$288.24 / $576.47 / $1,441.18.",
+        "Supernova (Pro $199/mo flat, 10 seats included, 500 GB cap, free tier available): Flat at $199/mo ($2,388/yr) for 5 and 10 seats—beating Zeroheight starting at seat #5 ($245 vs $199). Because 10 seats is the published allowance with no listed overage price, 25-seat teams must confirm an enterprise or extra-seat quote directly.",
+        "Lingo (Starter $80/mo base + $16/editor at 100 GB; Business $160/mo base + $16/editor at 200 GB+, 30-day free trial): At 100 GB, totals are $160/mo (5 seats), $240/mo (10 seats), and $480/mo (25 seats). At 500 GB (Business tier cap 200 GB—confirm excess storage), totals rise to $240 / $320 / $560/mo.",
+        "Flipsnack (Business from $360/mo billed yearly, 10 seats included, 500 GB cap, free preview mode): Flat at $360/mo ($4,320/yr) for 5 and 10 seats, beating Zeroheight once a team hits 8 editors ($392 vs $360). Confirm pricing beyond 10 seats directly with Flipsnack.",
+        "Marq (Pro $10/user/mo at 100 GB, Business $16.67/user/mo at 500 GB, free 1-user tier, 33% annual discount): At 100 GB annual, $50/mo (5 seats), $100/mo (10 seats), $250/mo (25 seats). At 500 GB annual, $83.35 / $166.70 / $416.75/mo. Monthly billing lifts 100 GB to ~$74.63 / $149.25 / $373.13.",
+        "Pitch (Plus $13/user/mo at 100 GB, Team $19/user/mo at 500 GB, Business $25/user/mo at 2 TB, free up to 5 seats): At 100 GB, $65/mo (5 seats), $130/mo (10 seats), $325/mo (25 seats). At 500 GB, $95 / $190 / $475/mo; at 1 TB, $125 / $250 / $625/mo.",
+        "Beautiful.ai (Pro $14.50/user/mo at 100 GB, Teams $40/user/mo at 1 TB, 14-day free trial): At 100 GB, $72.50/mo (5 seats), $145/mo (10 seats), $362.50/mo (25 seats). Moving to Teams (500 GB–1 TB) jumps to $200/mo (5 seats), $400/mo (10 seats), and $1,000/mo (25 seats)."
+      ]
+    },
+    {
+      "heading": "Creative Review Platforms at 5, 10, and 25 Seats: All 11 Commercial Tools",
+      "body": "Among creative proofing and visual feedback tools, storage caps and included seat bundles create surprising inversions between 5, 10, and 25 users. Note where lower tiers cap storage under 100 GB—teams working with lighter image and PDF files can sometimes stay one tier lower than heavy video teams.",
+      "bullets": [
+        "Flat unlimited-user tools — ProofHub (Essential $45/mo at 100 GB, Ultimate $89/mo at 500 GB, 10% annual discount, 14-day trial): $45/mo ($540/yr; ~$50/mo monthly) at 100 GB or $89/mo ($1,068/yr) at 500 GB regardless of headcount. Markup.io (Pro $79/mo at 100 GB, Business $499/mo at 1 TB, free tier): $79/mo ($948/yr) at 100 GB, jumping +$420/mo to $499/mo ($5,988/yr) at 500 GB–1 TB. PageProof (Team $249/mo at 5 TB cap, Team Plus $499/mo at 10 TB cap; rate card notes unlimited storage & proofs): $249/mo ($2,988/yr) across 5, 10, and 25 seats.",
+        "Seat-bucket tools — Approval Studio (Lite $60/mo for 5 GB & 5 seats, Pro $160/mo for 30 GB & 15 seats, Pro XL $300/mo for 500 GB & 50 seats, 10% annual discount, 14-day trial): $300/mo ($3,600/yr; ~$333.33/mo monthly) across 5, 10, and 25 seats at 100 GB+, though light teams under 30 GB save $140/mo on Pro ($160/mo). BugHerd (Standard $42/mo 50 GB/5 seats, Studio $67/mo 200 GB/10 seats, Premium $125/mo 1 TB/25 seats, +$6.60/extra seat): $67/mo at 5 and 10 seats (100 GB). At 25 seats on 100 GB, adding 15 seats to Studio hits $166/mo—$41/mo MORE than simply upgrading to Premium ($125/mo for 25 seats and 1 TB)!",
+        "Per-seat tools with larger storage caps (100 GB+ baseline) — Droplr ($6/user Pro Plus at 500 GB, $7/user Team at 1 TB, 3-day trial): $30 / $60 / $150/mo at 100–500 GB ($35 / $70 / $175/mo at 1 TB). Krock.io ($10/user Pro at 2 TB, 2 GB free for 1 user): $50 / $100 / $250/mo. Hightail ($12/user Pro at 500 GB, $24/user Teams at 2 TB, $36/user Business at 5 TB, 2 GB free Lite): $60 / $120 / $300/mo up to 500 GB, doubling to $120 / $240 / $600/mo at 1 TB. Ruttl ($18/user Pro at 500 GB, free tier): $90 / $180 / $450/mo.",
+        "Video and multi-tier per-seat tools — Wipster (Personal $9.95/user at 50 GB, Team $19.95/user at 250 GB, 14-day trial): At 100 GB+, Team costs $99.75 (5 seats), $199.50 (10 seats), and $498.75/mo (25 seats); teams staying under 50 GB pay $49.75 / $99.50 / $248.75/mo. ReviewStudio (Pro $12/user at 25 GB, Advanced $20/user at 50 GB, 3 active reviews free): Advanced hits $100 (5 seats), $200 (10 seats), and $500/mo (25 seats); under 25 GB, Pro is $60 / $120 / $300/mo."
+      ]
+    },
+    {
+      "heading": "Exact Break-Even Thresholds: When Flat Team Pricing Wins",
+      "body": "Instead of guessing whether your team is big enough for a flat plan, compare the exact seat count where per-user bills cross flat monthly prices under our 100 GB annual baseline (confirming higher tiers separately if you store heavy video).",
+      "bullets": [
+        "At 4–5 seats: ProofHub Essential ($45/mo unlimited) beats Krock.io ($10/user) starting at 5 seats ($50). Markup.io Pro ($79/mo unlimited) beats ReviewStudio Advanced ($20/user) at 4 seats ($80), Wipster Team ($19.95/user) at 4 seats ($79.80), and Ruttl ($18/user) at 5 seats ($90). In brand portals, Supernova Pro ($199/mo, 10 seats) beats Zeroheight ($49/editor) at 5 seats ($245 vs $199), and at 500 GB beats Beautiful.ai Teams ($40/user) at 5 seats ($200 vs $199).",
+        "At 7–10 seats: Markup.io Pro ($79/mo) overtakes Hightail Pro ($12/user) at 7 seats ($84) and Krock.io ($10/user) at 8 seats ($80). ProofHub Essential ($45/mo) overtakes Droplr ($6/user) at 8 seats ($48). Supernova Pro ($199/mo) beats Lingo Starter ($80 + $16/editor) at 8 seats ($208 vs $199)—and at 1 TB beats Pitch Business ($25/user) at 8 seats ($200 vs $199). Flipsnack Business ($360/mo, 10 seats) beats Zeroheight at 8 seats ($392 vs $360).",
+        "At 13–16 seats: PageProof Team ($249/mo unlimited, 5 TB cap) beats ReviewStudio Advanced ($20/user) at 13 seats ($260), Wipster Team ($19.95/user) at 13 seats ($259.35), and Ruttl ($18/user) at 14 seats ($252). Approval Studio Pro XL ($300/mo, 50 seats, 500 GB) beats ReviewStudio Advanced at 16 seats ($320). On brand decks at 100 GB, Beautiful.ai Pro ($14.50/user) passes $199 at 14 seats ($203) and Pitch Plus ($13/user) passes $199 at 16 seats ($208).",
+        "At 20–25 seats: PageProof Team ($249/mo) overtakes Hightail Pro ($12/user at 500 GB) at 21 seats ($252; at 1 TB Hightail Teams is $24/user and crosses at 11 seats) and overtakes Krock.io ($10/user) at 25 seats ($250). On 100 GB Marq Pro ($10/user), 20 seats hits $200/mo—crossing Supernova's $199/mo 10-seat cap only if team size is within Supernova's included seats."
+      ]
+    },
+    {
+      "heading": "Hidden Triggers That Break Naive Seat Calculations",
+      "body": "Three real-world billing quirks regularly flip a cheaper tool into the more expensive choice halfway through the year. Check all three before migrating active campaigns.",
+      "bullets": [
+        "External reviewer permissions: Verify whether client stakeholders who only pin comments or click Approve count as free guest reviewers or billable editors. On ProofHub, Markup.io, and PageProof you avoid that anxiety completely.",
+        "Tier-cliff overshoots like Markup.io and BugHerd: Markup.io wins at 4–8 seats under 100 GB ($79/mo), yet crossing 100 GB forces a jump to $499/mo—nearly double PageProof Team ($249/mo). Conversely, BugHerd's Studio seat-overage math costs $166/mo at 25 seats, $41/mo higher than BugHerd's own Premium tier ($125/mo).",
+        "Annual billing gaps on per-seat tools: Marq (33% annual discount), Zeroheight (15% annual discount), ProofHub (10%), and Approval Studio (10%) penalize monthly billing. Budget with monthly rates if headcount fluctuates seasonally for agency retainers."
+      ]
+    },
+    {
+      "heading": "How to Choose Fast Without Overbuying",
+      "body": "Match your active editor count, external approval volume, and file weight to one of three buyer profiles before comparing feature checklists.",
+      "bullets": [
+        "Small pod (under 5 editors, light files under 100 GB): Marq ($50/mo), Pitch ($65/mo), Droplr ($30/mo), Krock.io ($50/mo), or ProofHub Essential ($45/mo) keep Year-1 spend well under $800/yr.",
+        "Growing team (5–12 editors plus external clients): Flat unlimited tiers shine—ProofHub ($45–$89/mo), Markup.io Pro ($79/mo if strictly under 100 GB), BugHerd Studio ($67/mo up to 10 seats), and Supernova Pro ($199/mo up to 10 seats for design systems).",
+        "Larger studio or agency (15–25+ reviewers, heavy video/PDF): Unlimited or high-bucket plans win decisively—BugHerd Premium ($125/mo, 25 seats, 1 TB), PageProof Team ($249/mo unlimited), and Approval Studio Pro XL ($300/mo, 50 seats, 500 GB).",
+        "Official invoice reminder: All figures above reflect published catalog pricing verified on 2026-12-20 and serve only as budget planning estimates. Confirm guest-seat rules, storage overage charges, regional taxes, and enterprise quotes (especially above 10 seats on Supernova and Flipsnack) on the vendor's official invoice."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "slug": "open-source-dam-and-photo-stack-tco-2026",
+  "title": "Self-Hosted Open-Source DAM & Media Stack TCO (2026)",
+  "summary": "A practical cost and license breakdown of all 31 active open-source DAM, photo library, brand system, creative review, media processing, PIM, and file delivery repositories tracked by AssetRuff (verified 2026-12-20). Includes exact GitHub star counts, plain-language GPL/AGPL network-service sharing rules, and realistic monthly self-hosting budgets from 1 TB to 10 TB.",
+  "published": "2026-12-20",
+  "readMin": 9,
+  "sections": [
+    {
+      "heading": "Why $0 License Cost Does Not Mean $0 Total Cost",
+      "body": "Open-source media tools eliminate per-seat SaaS fees and sudden storage tier jumps, which makes them attractive once teams cross 1 TB of photography, product renders, or raw video. Still, self-hosting shifts expenses from vendor subscriptions to compute instances, object storage, outbound bandwidth, off-site backups, TLS maintenance, and operator time. Across the 31 verified active repositories in AssetRuff as of 2026-12-20, licenses cluster into permissive options (MIT: 8, Apache-2.0: 3), partial copyleft (MPL-2.0: 1, LGPL-2.1: 1, LGPL-3.0: 1), and strong copyleft (GPL-2.0: 2, GPL-3.0: 3, AGPL-3.0: 12). Note that public GitHub metrics and license tags are for planning only and do not constitute legal advice."
+    },
+    {
+      "heading": "License Spectrum: GPL and AGPL Network-Service Sharing Rules",
+      "body": "Before deploying modified open-source software inside a client portal or SaaS product, confirm what obligations each license carries. The brief summary below uses plain language and is not legal advice; consult qualified legal counsel before offering modified copyleft software to outside users or building a commercial product around it.",
+      "bullets": [
+        "Permissive licenses (MIT, Apache-2.0 — 11 repos): You can generally run, modify, and embed the code in internal or commercial products as long as you keep copyright and license notices. Apache-2.0 also adds explicit patent grant language.",
+        "File-level copyleft (MPL-2.0 — 1 repo: Penpot): Changes to existing MPL-licensed files must stay open under MPL-2.0, while separate proprietary files you add alongside them can typically remain closed.",
+        "Library copyleft (LGPL-2.1 and LGPL-3.0 — 2 repos: libvips, Alfresco): Proprietary apps can usually call or dynamically link against the unmodified library without opening the entire app's source code, provided changes to the library itself are shared and users can replace the library component.",
+        "Strong distribution copyleft (GPL-2.0 and GPL-3.0 — 5 repos): If you distribute modified software binaries or source code to external parties, you generally must share your corresponding modified source code under the same GPL license. Pure internal use without external distribution normally does not trigger source sharing.",
+        "Network-interaction copyleft (AGPL-3.0 — 12 repos): Extends GPL-style sharing duties to software run on a server when outside users interact with it over a network. Running an unmodified official release internally usually carries low friction, but if you modify an AGPL-3.0 tool (such as Immich, PhotoPrism, Nextcloud Files, or Kitsu) and host it for clients, partners, or paying subscribers online, you generally must offer the modified source code to those network users under AGPL-3.0."
+      ]
+    },
+    {
+      "heading": "DAM & Photo Libraries (15 Active Repositories)",
+      "body": "AssetRuff tracks 15 self-hosted digital asset, file sync, and photo management platforms. Notice that 10 of the 15 use AGPL-3.0, 2 use GPL-2.0, 2 use MIT, and 1 uses LGPL-3.0. Teams building internal archives can deploy most of these cleanly with Docker; teams planning custom white-label client portals should review AGPL-3.0 obligations first.",
+      "bullets": [
+        "Immich (immich-app/immich) — 122,887 stars | AGPL-3.0: Fast self-hosted photo and video backup and library with mobile apps and face/object indexing.",
+        "PhotoPrism (photoprism/photoprism) — 40,562 stars | AGPL-3.0: Privacy-first AI-assisted photo and video browser built for RAW collections and home or studio archives.",
+        "Nextcloud Files (nextcloud/server) — 37,918 stars | AGPL-3.0: Full self-hosted file collaboration server covering shares, permissions, WebDAV, and plugin ecosystems.",
+        "Ente Photos (ente-io/ente) — 31,205 stars | AGPL-3.0: End-to-end encrypted photo and document backup server and client suite.",
+        "Seafile (haiwen/seafile) — 15,556 stars | GPL-2.0: High-performance block-level file sync and share server suited for large multi-gigabyte creative folders.",
+        "OwnCloud (owncloud/core) — 8,859 stars | AGPL-3.0: Classic web file server core supporting WebDAV, external storage mounts, and enterprise auth extensions.",
+        "LibrePhotos (LibrePhotos/librephotos) — 8,240 stars | MIT: Self-hosted photo library with faces, places, events, and semantic search under a permissive MIT license.",
+        "TagSpaces (tagspaces/tagspaces) — 5,431 stars | AGPL-3.0: Cross-platform offline-friendly file organizer built around sidecar metadata tags without forcing a proprietary database.",
+        "Lychee (LycheeOrg/Lychee) — 4,351 stars | MIT: Lightweight web gallery and album manager popular with photographers who want fast MIT-licensed sharing.",
+        "Nextcloud Memories (pulsejet/memories) — 3,904 stars | AGPL-3.0: Modern high-speed photo timeline and gallery app running on top of Nextcloud Files.",
+        "Piwigo (Piwigo/Piwigo) — 3,900 stars | GPL-2.0: Mature PHP-based photo library and DAM supporting albums, batch uploads, and role permissions.",
+        "Pydio Cells (pydio/cells) — 2,259 stars | AGPL-3.0: Go-based file sharing and governance platform tailored to S3-compatible object storage.",
+        "Tropy (tropy/tropy) — 1,176 stars | AGPL-3.0: Research photograph organizer designed for archivists, museums, and editorial researchers annotating primary sources.",
+        "Chevereto (chevereto/chevereto) — 1,041 stars | AGPL-3.0: Self-hosted image and video hosting platform built for multi-user media sharing sites.",
+        "Alfresco (Alfresco/alfresco-community-repo) — 248 stars | LGPL-3.0: Enterprise content repository core suited for regulated document workflows and custom Java integrations."
+      ]
+    },
+    {
+      "heading": "Brand Portals & Design Systems (3 Active Repositories)",
+      "body": "Instead of paying per-editor fees for hosted brand portals or component docs, product and design teams frequently pair these three repositories with a static site host or container server.",
+      "bullets": [
+        "Storybook (storybookjs/storybook) — 92,010 stars | MIT: Interactive UI component workshop and living documentation hub that exports cleanly to static hosting.",
+        "Penpot (penpot/penpot) — 63,647 stars | MPL-2.0: Self-hosted collaborative design and prototyping platform using open web standards such as SVG and CSS.",
+        "Tokens Studio (tokens-studio/figma-plugin) — 1,640 stars | MIT: Design token plugin syncing colors, typography, and spacing variables between design files and Git repositories."
+      ]
+    },
+    {
+      "heading": "Creative Review (1 Active Repository)",
+      "body": "Frame-accurate open-source proofing has fewer active entrants than photo libraries, largely because transcoding and collaborative timelines require heavy maintenance. One active project stands out in AssetRuff's catalog for studio production teams.",
+      "bullets": [
+        "Kitsu (cgwire/kitsu) — 809 stars | AGPL-3.0: Collaborative review, shot tracking, and approval platform built specifically for animation, VFX, and video production teams."
+      ]
+    },
+    {
+      "heading": "Media Processing & Upload Libraries (8 Active Repositories)",
+      "body": "Engineering teams that want to replace usage-billed image APIs often combine a browser uploader with an on-demand resizing proxy or batch encoder. Six of these eight tools use permissive MIT or Apache-2.0 terms, libvips uses LGPL-2.1, and Caesium uses GPL-3.0 (mainly a desktop/CLI utility).",
+      "bullets": [
+        "Sharp (lovell/sharp) — 32,942 stars | Apache-2.0: High-speed Node.js image resizing, format conversion (WebP, AVIF, JPEG, PNG, TIFF), and metadata stripping powered by libvips.",
+        "Uppy (transloadit/uppy) — 31,118 stars | MIT: Modular JavaScript file uploader supporting resumable tus uploads, drag-and-drop, and cloud imports for React and web apps.",
+        "Squoosh (GoogleChromeLabs/squoosh) — 26,317 stars | Apache-2.0: Browser-based codec comparison and compression tool useful for manual QA and small-batch optimization.",
+        "libvips (libvips/libvips) — 11,901 stars | LGPL-2.1: Low-memory streaming image processing engine behind Sharp, imgproxy, and many production web stacks.",
+        "imgproxy (imgproxy/imgproxy) — 11,263 stars | Apache-2.0: Standalone signed-URL server for fast, secure on-the-fly resizing and format conversion from remote S3 or HTTP origins.",
+        "Thumbor (thumbor/thumbor) — 10,540 stars | MIT: Python imaging service supporting smart face-aware cropping, filters, and on-demand CDN caching.",
+        "Caesium (Lymphatus/caesium-image-compressor) — 6,579 stars | GPL-3.0: Desktop and CLI batch image compressor focused on cutting file sizes with minimal visible quality loss.",
+        "UploadThing (pingdotgg/uploadthing) — 5,395 stars | MIT: Type-safe file upload tooling built for modern TypeScript and Next.js web applications."
+      ]
+    },
+    {
+      "heading": "Product Content (PIM) & File Delivery (4 Active Repositories)",
+      "body": "When product catalogs or ad-hoc client transfers sit next to your asset library, adding a lightweight open-source PIM or browser-to-browser transfer utility avoids paying extra seat licenses across merchandising and freelance contributors.",
+      "bullets": [
+        "UnoPim (unopim/unopim) — 11,282 stars | MIT: Open-source Product Information Management platform tailored to small and midsize retail and e-commerce teams.",
+        "AtroPIM (atrocore/atropim) — 215 stars | GPL-3.0: Flexible, headless-capable open-source PIM built for complex multi-channel SKU attributes and localized specs.",
+        "PairDrop (schlagmichdoch/PairDrop) — 12,067 stars | GPL-3.0: Peer-to-peer browser file transfer app for moving images, videos, PDFs, and links with zero account setup.",
+        "Internxt (internxt/drive-web) — 163 stars | AGPL-3.0: Open-source web client for end-to-end encrypted cloud storage and private file sharing."
+      ]
+    },
+    {
+      "heading": "Realistic Self-Hosted Monthly Budget (VPS + Storage + Bandwidth)",
+      "body": "Planning only for the base VPS bill underestimates real operating expenses. A dependable baseline stack for a small creative team (roughly 500 GB to 1 TB of active files, automated daily backups, and low external download volume) starts around $20 to $40+ per month in direct infrastructure before counting staff time.",
+      "bullets": [
+        "Starter team baseline (500 GB–1 TB, $20–$40+/mo infra): 1 VPS with 2–4 vCPU and 4–8 GB RAM ($10–$22/mo), 1 TB S3-compatible object storage ($6–$10/mo), off-site encrypted backup copy ($3–$7/mo), plus domain/DNS/monitoring ($1–$3/mo). Fits Immich, Lychee, PhotoPrism, or imgproxy + Sharp.",
+        "Growing studio (2 TB–5 TB, $55–$130/mo infra): Upgraded 4–8 vCPU / 16 GB RAM server for video transcoding or ML indexing ($25–$60/mo), 5 TB object storage ($30–$45/mo), mirrored off-site backups ($15–$25/mo), and modest CDN/egress overage allowance. Watch egress charges carefully when clients download raw 4K assets.",
+        "High-volume archive (10 TB+, $140–$320+/mo infra): Separate application and worker nodes or GPU burst transcoding, 10 TB active storage plus cold archive tier, dedicated database backups, staging instance for safe major upgrades, and low-egress CDN caching in front of imgproxy or Thumbor.",
+        "Hidden labor cost (4–12 hrs/mo): OS patches, container upgrades, PostgreSQL/MariaDB migrations, TLS certificate checks, broken webhook fixes, and restore drills easily represent $200–$1,200/mo in internal engineering value depending on hourly rates. Include that figure honestly when comparing self-hosting against $89–$225/mo unlimited-user SaaS DAMs."
+      ]
+    },
+    {
+      "heading": "Practical Stack Combinations & Break-Even Rule of Thumb",
+      "body": "Most teams get the best return by self-hosting only the layer where SaaS fees climb fastest, instead of replacing every creative workflow at once.",
+      "bullets": [
+        "Replace image API overages first: Put Uppy (MIT) + imgproxy (Apache-2.0) or Sharp (Apache-2.0) in front of low-egress S3-compatible object storage behind a CDN cache. Total infra stays near $20–$50/mo for millions of resized thumbnails.",
+        "Keep internal RAW & video libraries off per-seat DAMs: Pair Immich (AGPL-3.0) or Seafile (GPL-2.0) for internal archives with a lightweight commercial proofing tool only for external client sign-off.",
+        "Know when SaaS still wins: If no engineer owns backups, security patches, and upgrade testing—or if total files stay under 500 GB with 5–10 users—a fixed-fee commercial DAM often costs less once maintenance hours are included.",
+        "Disclaimer: Repository star counts, license classifications, and infrastructure estimates are compiled as of 2026-12-20 for budgeting and research only. Always verify current repository licenses, security advisories, and cloud provider rates, and consult qualified legal counsel before shipping modified copyleft software."
+      ]
+    }
+  ]
+}
